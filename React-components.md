@@ -12,7 +12,7 @@ Foo/Foo.tsx
 Foo/index.ts
 ```
 
-If your component has one or more sub-components, use the following directory structure:
+If your component has one or more child components, use the following directory structure:
 
 ```
 Foo/Bar/Bar.css.ts
@@ -28,7 +28,7 @@ Foo/Foo/index.ts
 Foo/index.ts
 ```
 
-A component shouldn’t publicly export any of their sub-components. In the previous example, `Foo/index.ts` should only export `Foo`:
+A component shouldn’t publicly export any of their child components. In the previous example, `Foo/index.ts` should only export `Foo`:
 
 ```TypeScript
 export { Foo } from "./Foo";
