@@ -1,5 +1,29 @@
 # Packages
 
+- [Mission](#mission)
+  * [DRY](#dry)
+- [Organization](#organization)
+  * [@piximi/components](#-piximi-components)
+  * [@piximi/evaluate-classifier-dialog](#-piximi-evaluate-classifier-dialog)
+  * [@piximi/fit-classifier-dialog](#-piximi-fit-classifier-dialog)
+  * [@piximi/gallery-dialog](#-piximi-gallery-dialog)
+  * [@piximi/help-dialog](#-piximi-help-dialog)
+  * [@piximi/hooks](#-piximi-hooks)
+  * [@piximi/image-viewer-dialog](#-piximi-image-viewer-dialog)
+  * [@piximi/models](#-piximi-models)
+  * [@piximi/navigation-drawer](#-piximi-navigation-drawer)
+  * [@piximi/open-example-classifier-dialog](#-piximi-open-example-classifier-dialog)
+  * [@piximi/send-feedback-dialog](#-piximi-send-feedback-dialog)
+  * [@piximi/settings-dialog](#-piximi-settings-dialog)
+  * [@piximi/store](#-piximi-store)
+  * [@piximi/theme](#-piximi-theme)
+  * [@piximi/translations](#-piximi-translations)
+  * [@piximi/types](#-piximi-types)
+  * [@piximi/upload-image-dialog](#-piximi-upload-image-dialog)
+  * [piximi](#piximi)
+- [Creating a new package](#creating-a-new-package)
+  * [Storybook](#storybook)
+
 ## Mission
 
 The aim of Piximi’s multi-package organization is three-fold: 
