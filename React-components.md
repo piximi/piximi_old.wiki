@@ -33,3 +33,12 @@ A component shouldn’t publicly export any of their child components. In the pr
 ```TypeScript
 export { Foo } from "./Foo";
 ```
+
+## Cascading Style Sheets (CSS)
+
+```TypeScript
+import {Theme} from "@material-ui/core";
+import {createStyles} from "@material-ui/styles";
+
+export const styles = ({ palette, spacing }: Theme) => createStyles({});
+```
