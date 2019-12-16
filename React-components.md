@@ -1,0 +1,35 @@
+# React
+
+## Organization
+
+Use the following directory structure for new React components:
+
+```
+Foo/Foo.css.ts
+Foo/Foo.stories.tsx
+Foo/Foo.test.tsx
+Foo/Foo.tsx
+Foo/index.ts
+```
+
+If your component has one or more sub-components, use the following directory structure:
+
+```
+Foo/Bar/Bar.css.ts
+Foo/Bar/Bar.stories.tsx
+Foo/Bar/Bar.test.tsx
+Foo/Bar/Bar.tsx
+Foo/Bar/index.ts
+Foo/Foo/Foo.css.ts
+Foo/Foo/Foo.stories.tsx
+Foo/Foo/Foo.test.tsx
+Foo/Foo/Foo.tsx
+Foo/Foo/index.ts
+Foo/index.ts
+```
+
+A component shouldn’t publicly export any of their sub-components. In the previous example, `Foo/index.ts` should only export `Foo`:
+
+```TypeScript
+export { Foo } from "./Foo";
+```
