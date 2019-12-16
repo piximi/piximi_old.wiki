@@ -16,4 +16,6 @@ If you find yourself duplicating code, it’s time to create a new package. Pack
 
 ### Storybook
 
-Packages with React components should include a `storybook` command and a `.storybook` directory with an appropriate Storybook configuration. Most packages will only have one story that corresponds to the package’s one exported component. For example, `image-viewer-dialog` has one story for the `ImageViewerDialog` component. Likewise, `fit-classifier-dialog` has one story for the `FitClassifierDialog` component. A noteworthy exception are packages that export more than one component, e.g. `@piximi/components` has a story for each of its exported components.
+Packages with React components should include a `storybook` command and a `.storybook` directory with an appropriate Storybook configuration.
+
+Most packages will only have one story that corresponds to the package’s one exported component. For example, `image-viewer-dialog` has one story for the `ImageViewerDialog` component. Likewise, `fit-classifier-dialog` has one story for the `FitClassifierDialog` component. A noteworthy exception are packages that export more than one component, e.g. `@piximi/components` has a story for each of its exported components.
