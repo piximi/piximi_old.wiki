@@ -18,7 +18,7 @@ This repository includes both the Piximi web app (`packages/piximi`) and the han
 
 ### @piximi/components
 
-generic React components
+Generic React components
 
 ### @piximi/evaluate-classifier-dialog
 
@@ -38,7 +38,7 @@ Piximi’s `HelpDialog` component
 
 ### @piximi/hooks
 
-generic React hooks
+Generic React hooks
 
 ### @piximi/image-viewer-dialog
 
